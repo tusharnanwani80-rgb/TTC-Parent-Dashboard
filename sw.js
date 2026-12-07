@@ -31,7 +31,8 @@ self.addEventListener('push', function (event) {
 
   event.waitUntil(self.registration.showNotification(p.title || 'TTC', {
     body: p.body || '',
-    icon: 'icon.png',
+    icon: 'icon.png',          // big icon
+    badge: 'whitettc.png',     // small status-bar icon (white on transparent PNG)
     tag: p.tag || 'ttc',
     renotify: true,
     data: { tab: p.tab || 'home' }
